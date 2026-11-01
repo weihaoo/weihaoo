@@ -1,4 +1,6 @@
-## Hi there 👋
+![Penguin](https://media.giphy.com/media/daeKl3P4SissU/giphy.gif)
+
+## Hi, I'm Wei Hao 👋
 
 <!--
 **weihaoo/weihaoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
